@@ -61,7 +61,7 @@ Once downloaded, import the library and restart your IDE.
 
 ## Contributing
 
-See the repository-local [contribution guide](../CONTRIBUTING.md) for reporting issues and submitting focused pull requests while preserving the educational context.
+For questions or corrections, email [david.tom@davidtomofficial.com](mailto:david.tom@davidtomofficial.com) or follow the [contribution guide](../CONTRIBUTING.md). Keep changes focused on the original learning goals.
 
 ## Authors
 

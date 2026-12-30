@@ -1,3 +1,18 @@
+# Character counts and palindromes (pa13)
+
+[Back to the collection](../../../../../../README.md#coursework) · CSN CS 202 · 2023
+
+This C++ exercise checks a sequence of A, C, G and T characters, counts each letter and compares the sequence with its reverse. The sample output shows what happens when both strings match.
+
+[Read the C++ source](pa13a.cpp) · [Sample output](pa13a-output0.txt)
+
+[Partial snapshot](../../../../../../RIGHTS-AND-PROVENANCE.md#material-retained-in-reference-archives) · [Source manifest](../../../../../../SOURCE-MANIFEST.json)
+
+<details>
+<summary>Historical project notes and setup instructions</summary>
+
+These are the original course notes. Follow your course’s academic integrity policy. The old [Makefile](Makefile) includes a course submission command. Review the targets before running any commands.
+
 # pa13
 
 > **Collection snapshot.** Some original files remain in the reference archive (2 mapped files); this snapshot may not build or run. Original dates and learning claims below are historical. See the [source manifest](../../../../../../SOURCE-MANIFEST.json) and [coverage notes](../../../../../../RIGHTS-AND-PROVENANCE.md#material-retained-in-reference-archives).
@@ -58,7 +73,11 @@ Once downloaded, import the library and restart your IDE.
 6. Contribute to further developments.
 7. Repeat as needed
 
+</details>
+
 ## Contributing
+
+For questions or corrections, email David Tom at [david.tom@davidtomofficial.com](mailto:david.tom@davidtomofficial.com).
 
 See the repository-local [contribution guide](../../../../../../provenance/cpp-examples/CONTRIBUTING.md) for reporting issues and submitting focused pull requests while preserving the educational context.
 

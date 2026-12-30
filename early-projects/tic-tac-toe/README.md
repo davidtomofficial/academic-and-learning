@@ -1,3 +1,16 @@
+# Tic-Tac-Toe with minimax
+
+[Back to the collection](../../README.md#early-personal-projects) · Personal project · 2023
+
+The original C++ project notes describe a computer player that evaluates possible moves using minimax and alpha-beta pruning. This snapshot preserves the design notes, with the separately credited source retained in the reference archive.
+
+[Read about the source and attribution](../../RIGHTS-AND-PROVENANCE.md#material-retained-in-reference-archives)
+
+<details>
+<summary>Historical project notes and setup instructions</summary>
+
+These notes document the original environment. The commands and examples may depend on older software.
+
 # Tic Tac Toe
 
 > **Collection snapshot.** Some original files remain in the reference archive (1 mapped file); this snapshot may not build or run. Original dates and learning claims below are historical. See the [source manifest](../../SOURCE-MANIFEST.json) and [coverage notes](../../RIGHTS-AND-PROVENANCE.md#material-retained-in-reference-archives).
@@ -73,7 +86,11 @@ Once downloaded, import the library and restart your IDE.
 6. Contribute to further developments.
 7. Repeat as needed
 
+</details>
+
 ## Contributing
+
+For questions or corrections, email David Tom at [david.tom@davidtomofficial.com](mailto:david.tom@davidtomofficial.com).
 
 See the repository-local [contribution guide](../../provenance/cpp-examples/CONTRIBUTING.md) for reporting issues and submitting focused pull requests while preserving the educational context.
 

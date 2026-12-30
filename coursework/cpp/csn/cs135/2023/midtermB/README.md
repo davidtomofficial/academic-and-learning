@@ -1,3 +1,16 @@
+# Vowel counter (midtermB)
+
+[Back to the collection](../../../../../../README.md#coursework) · CSN CS 135 · 2023
+
+This C++ program counts vowels in a text file and reports their share of all characters excluding whitespace. It distinguishes unreadable files, blank input and text with no vowels.
+
+[Read the counter](midtermB.cpp) · [Sample text](test0.txt)
+
+<details>
+<summary>Historical project notes and setup instructions</summary>
+
+These are the original course notes. Follow your course’s academic integrity policy.
+
 # midtermB
 
 > **Collection snapshot.** Original dates and learning claims below are historical. See the [source manifest](../../../../../../SOURCE-MANIFEST.json) and [coverage notes](../../../../../../RIGHTS-AND-PROVENANCE.md#material-retained-in-reference-archives).
@@ -67,7 +80,11 @@ Once downloaded, import the library and restart your IDE.
 6. Contribute to further developments.
 7. Repeat as needed
 
+</details>
+
 ## Contributing
+
+For questions or corrections, email David Tom at [david.tom@davidtomofficial.com](mailto:david.tom@davidtomofficial.com).
 
 See the repository-local [contribution guide](../../../../../../provenance/cpp-examples/CONTRIBUTING.md) for reporting issues and submitting focused pull requests while preserving the educational context.
 

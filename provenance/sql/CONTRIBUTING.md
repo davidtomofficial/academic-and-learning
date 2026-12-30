@@ -2,6 +2,8 @@
 
 This repository preserves historical educational work. Focused documentation corrections, reproducible bug reports, and small improvements that retain the original learning context are welcome.
 
+Send project questions or suggested corrections to [david.tom@davidtomofficial.com](mailto:david.tom@davidtomofficial.com). Include the example name and omit student records and private data.
+
 ## Report an issue
 
 Use this repository's [issues](https://github.com/davidtomofficial/academic-and-learning/issues). Identify the affected directory or file, explain the expected and observed behavior, and provide reproduction steps. For execution issues, include the database product/version and practice-database setup.

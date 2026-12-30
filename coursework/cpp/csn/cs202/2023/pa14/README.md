@@ -1,3 +1,18 @@
+# Word frequency report (pa14)
+
+[Back to the collection](../../../../../../README.md#coursework) · CSN CS 202 · 2023
+
+This C++ program converts words to lowercase and counts occurrences. It lists the most frequent words first and breaks ties alphabetically.
+
+[Read the word counter](pa14.cpp) · [Sample report](pa14-output0.txt)
+
+[Partial snapshot](../../../../../../RIGHTS-AND-PROVENANCE.md#material-retained-in-reference-archives) · [Source manifest](../../../../../../SOURCE-MANIFEST.json)
+
+<details>
+<summary>Historical project notes and setup instructions</summary>
+
+These are the original course notes. Follow your course’s academic integrity policy. The old [Makefile](Makefile) includes a course submission command. Review the targets before running any commands.
+
 # pa14
 
 > **Collection snapshot.** Some original files remain in the reference archive (3 mapped files); this snapshot may not build or run. Original dates and learning claims below are historical. See the [source manifest](../../../../../../SOURCE-MANIFEST.json) and [coverage notes](../../../../../../RIGHTS-AND-PROVENANCE.md#material-retained-in-reference-archives).
@@ -59,7 +74,11 @@ Once downloaded, import the library and restart your IDE.
 6. Contribute to further developments.
 7. Repeat as needed
 
+</details>
+
 ## Contributing
+
+For questions or corrections, email David Tom at [david.tom@davidtomofficial.com](mailto:david.tom@davidtomofficial.com).
 
 See the repository-local [contribution guide](../../../../../../provenance/cpp-examples/CONTRIBUTING.md) for reporting issues and submitting focused pull requests while preserving the educational context.
 
