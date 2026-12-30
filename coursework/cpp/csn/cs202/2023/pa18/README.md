@@ -1,3 +1,18 @@
+# Arithmetic expression evaluator (pa18)
+
+[Back to the collection](../../../../../../README.md#coursework) · CSN CS 202 · 2023
+
+This C++ program uses a stack to convert integer expressions to postfix notation, then evaluates each expression. The conversion accounts for operator precedence.
+
+[Read the evaluator](pa18.cpp) · [Stack implementation](Stack.hpp) · [Example inputs](Pjudge/pa18-input0.txt)
+
+[Partial snapshot](../../../../../../RIGHTS-AND-PROVENANCE.md#material-retained-in-reference-archives) · [Source manifest](../../../../../../SOURCE-MANIFEST.json)
+
+<details>
+<summary>Historical project notes and setup instructions</summary>
+
+These are the original course notes. Follow your course’s academic integrity policy. The old [Makefile](Makefile) includes a course submission command. Review the targets before running any commands.
+
 # pa18
 
 > **Collection snapshot.** Some original files remain in the reference archive (3 mapped files); this snapshot may not build or run. Original dates and learning claims below are historical. See the [source manifest](../../../../../../SOURCE-MANIFEST.json) and [coverage notes](../../../../../../RIGHTS-AND-PROVENANCE.md#material-retained-in-reference-archives).
@@ -54,7 +69,11 @@ Once downloaded, import the library and restart your IDE.
 6. Contribute to further developments.
 7. Repeat as needed
 
+</details>
+
 ## Contributing
+
+For questions or corrections, email David Tom at [david.tom@davidtomofficial.com](mailto:david.tom@davidtomofficial.com).
 
 See the repository-local [contribution guide](../../../../../../provenance/cpp-examples/CONTRIBUTING.md) for reporting issues and submitting focused pull requests while preserving the educational context.
 

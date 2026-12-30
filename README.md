@@ -1,51 +1,43 @@
 # Coursework & Early Projects
 
-**David Tom Official · Systems, Automation & Software**
+In 2023 and 2024, I studied programming and database design at the College of Southern Nevada (CSN) and explored search automation and mobile development independently. This archive brings together 17 projects from that period.
 
-[Profile](https://github.com/davidtomofficial) · [Portfolio](https://davidtomofficial.com/) · [Project index & chronology](https://github.com/davidtomofficial/davidtomofficial/blob/main/academic-and-learning/README.md)
+Today I build [Windows administration tools](https://github.com/davidtomofficial/Windows-System-Administration) for technicians. [DeviceCare](https://davidtomofficial.com/devicecare/) shows how I use PowerShell to turn memory and disk space checks into an offline report.
 
-Historical coursework, independent learning and early personal projects curated by David Tom. This is the public home for the reviewed material previously spread across the C++, Python, SQL and Web/App repositories.
+[David Tom’s portfolio](https://davidtomofficial.com/) · [GitHub profile](https://github.com/davidtomofficial) · [Project chronology](https://github.com/davidtomofficial/davidtomofficial/blob/main/academic-and-learning/README.md)
 
-**Status: historical collection.** Source snapshots may be partial and may not build or run. Current dependencies, compatibility and runtime behavior have not been revalidated. Each project guide describes its coverage.
+## Three examples to explore
+
+- **Search automation in Python.** I used NLTK’s WordNet to generate alternative search phrases. The [query builder](independent-learning/python/synonym-searcher/SynonymSearcher.py#L185-L205) shows how the number of searches can grow with each added word.
+- **Performance testing in C++.** I wrote a [benchmark](coursework/cpp/csn/cs202/2023/pa16/pa16.cpp) to compare sorting and search times as inputs grow. [Five unit tests](coursework/cpp/csn/cs202/2023/pa16/unit-tests.cpp#L398-L435) check sort order and searches for present and missing values.
+- **Database design in SQL Server.** I modeled loans for a fictional library. The [relationship diagram](coursework/sql/cit-180-library/cit180_ERD_hwFinal.drawio.pdf) and [project guide](coursework/sql/cit-180-library/README.md) show how a loan connects a book to its borrower.
 
 ## Coursework
 
-| Project | Context | Browse |
-| --- | --- | --- |
-| Library database final assignment | CSN · CIT 180 · 2023 | [Project snapshot](coursework/sql/cit-180-library/README.md) · 4 files |
-| Vowel counter | CSN · CS135 · 2023 | [Project snapshot](coursework/cpp/csn/cs135/2023/midtermB/README.md) · 5 files |
-| Book cipher | CSN · course number unconfirmed · 2023 | [Project snapshot](coursework/cpp/csn/course-unconfirmed/2023/pa08/README.md) · 6 files |
-| Grade calculator | CSN · course number unconfirmed · 2023 | [Project snapshot](coursework/cpp/csn/course-unconfirmed/2023/pa09/README.md) · 3 files |
-| Grade report | CSN · course number unconfirmed · 2023 | [Project snapshot](coursework/cpp/csn/course-unconfirmed/2023/finalB/README.md) · 3 files |
-| DNA and custom vectors | CSN · CS202 · 2023 | [Project snapshot](coursework/cpp/csn/cs202/2023/pa13/README.md) · 12 files |
-| Vector grade calculation | CSN · CS202 · 2023 | [Project snapshot](coursework/cpp/csn/cs202/2023/pa13b/README.md) · 10 files |
-| Word-frequency counter | CSN · CS202 · 2023 | [Project snapshot](coursework/cpp/csn/cs202/2023/pa14/README.md) · 8 files |
-| Recursion exercises | CSN · CS202 · 2023 | [Project snapshot](coursework/cpp/csn/cs202/2023/pa15/README.md) · 4 files |
-| Sorting and searching | CSN · CS202 · 2023 | [Project snapshot](coursework/cpp/csn/cs202/2023/pa16/README.md) · 4 files |
-| Linked-list input processing | CSN · CS202 · 2023 | [Project snapshot](coursework/cpp/csn/cs202/2023/pa17b/README.md) · 4 files |
-| Infix/postfix expressions | CSN · CS202 · 2023 | [Project snapshot](coursework/cpp/csn/cs202/2023/pa18/README.md) · 13 files |
-| CSN Cafe website | CSN · CIT 151 · Spring 2024 | [Project snapshot](coursework/web/cit-151-cafe/README.md) · 9 files |
+| Course | Projects |
+| --- | --- |
+| CS 135 · 2023 | [Vowel counter](coursework/cpp/csn/cs135/2023/midtermB/README.md) |
+| CS 202 · 2023 | [DNA and custom vectors](coursework/cpp/csn/cs202/2023/pa13/README.md) · [Vector grade calculation](coursework/cpp/csn/cs202/2023/pa13b/README.md) · [Word frequency](coursework/cpp/csn/cs202/2023/pa14/README.md) · [Recursion](coursework/cpp/csn/cs202/2023/pa15/README.md) |
+| CS 202 · 2023 | [Sorting and searching](coursework/cpp/csn/cs202/2023/pa16/README.md) · [Linked lists](coursework/cpp/csn/cs202/2023/pa17b/README.md) · [Infix and postfix expressions](coursework/cpp/csn/cs202/2023/pa18/README.md) |
+| Other C++ · 2023 (course number unconfirmed) | [Book cipher](coursework/cpp/csn/course-unconfirmed/2023/pa08/README.md) · [Grade calculator](coursework/cpp/csn/course-unconfirmed/2023/pa09/README.md) · [Grade report](coursework/cpp/csn/course-unconfirmed/2023/finalB/README.md) |
+| CIT 180 · 2023 | [Library database](coursework/sql/cit-180-library/README.md) |
+| CIT 151 · Spring 2024 | [CSN Cafe website](coursework/web/cit-151-cafe/README.md) |
 
 ## Independent learning
 
-No course origin is established for these Python experiments.
-
-| Project | Context | Browse |
-| --- | --- | --- |
-| SynonymSearcher | Python · 2023 | [Project snapshot](independent-learning/python/synonym-searcher/README.md) · 2 files |
-| googleSearch | Python · 2023 | [Project snapshot](independent-learning/python/google-search/README.md) · 2 files |
+In 2023 I experimented with [running searches from a Python prompt](independent-learning/python/google-search/README.md) and [expanding searches with synonyms](independent-learning/python/synonym-searcher/README.md).
 
 ## Early personal projects
 
-| Project | Context | Browse |
-| --- | --- | --- |
-| Tic-Tac-Toe experiment | C++ · 2023 | [Project overview](early-projects/tic-tac-toe/README.md) · 1 file |
-| Community-app prototype | React Native / Expo · 2024 | [Project snapshot](early-projects/community-app/README.md) · 10 files |
+- [Tic-Tac-Toe](early-projects/tic-tac-toe/README.md) (2023) describes how a computer player selects a move. The archive includes the project description only.
+- [Community app](early-projects/community-app/README.md) (2024) explores navigation between screens in a React Native and Expo prototype.
 
 ## Preservation and rights
 
-The original repositories retain their files, branches and complete Git history for reference. This collection contains curated snapshots with exact original revisions recorded in the [source manifest](SOURCE-MANIFEST.json). Original-source URLs are provenance references and may require archive access.
+These historical snapshots are for study. Some are partial and may require older dependencies. Check each project guide before running code and follow your course’s academic integrity policy.
 
-The collection contains 109 source and provenance files, plus this index, the [rights note](RIGHTS-AND-PROVENANCE.md) and the manifest. Another 44 mapped files remain in the reference archives, including historical executables, supplied course material and media with unresolved provenance. Existing notices and attributions are retained; no collection-wide license is assigned.
+The [source manifest](SOURCE-MANIFEST.json) records original revisions and file locations. Some source links require archive access. Existing [rights and attributions](RIGHTS-AND-PROVENANCE.md) apply to individual files. There is no collection-wide license.
 
-For current systems work, visit [Windows System Administration](https://github.com/davidtomofficial/Windows-System-Administration).
+## Questions and corrections
+
+Found a broken link or want to discuss a project? Email me at [david.tom@davidtomofficial.com](mailto:david.tom@davidtomofficial.com) or [open an issue](https://github.com/davidtomofficial/academic-and-learning/issues) with the project name and file path.

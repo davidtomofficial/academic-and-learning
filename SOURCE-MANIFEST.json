@@ -9,7 +9,8 @@
     "status": "included_snapshot",
     "source_url": "https://github.com/davidtomofficial/Python/blob/16200d10e41010ae04567db2d468329ad46f7977/CONTRIBUTING.md",
     "changes": [
-      "Updated navigation for reference archives and documented partial-snapshot coverage"
+      "Updated navigation for reference archives and documented partial-snapshot coverage",
+      "Added the public project email to the contribution guidance."
     ],
     "source_access": "reference_archive; original-source URL may require repository access"
   },
@@ -24,7 +25,8 @@
     "source_url": "https://github.com/davidtomofficial/Python/blob/16200d10e41010ae04567db2d468329ad46f7977/README.md",
     "changes": [
       "Resolved Markdown navigation against prepared copies or exact original snapshots",
-      "Updated navigation for reference archives and documented partial-snapshot coverage"
+      "Updated navigation for reference archives and documented partial-snapshot coverage",
+      "Added the public project email to the contribution guidance."
     ],
     "source_access": "reference_archive; original-source URL may require repository access"
   },
@@ -39,7 +41,8 @@
     "source_url": "https://github.com/davidtomofficial/Python/blob/16200d10e41010ae04567db2d468329ad46f7977/SynonymSearcher/README.md",
     "changes": [
       "Resolved Markdown navigation against prepared copies or exact original snapshots",
-      "Updated navigation for reference archives and documented partial-snapshot coverage"
+      "Updated navigation for reference archives and documented partial-snapshot coverage",
+      "Added a project summary, navigation and public contact. Preserved the original notes in an expandable section."
     ],
     "source_access": "reference_archive; original-source URL may require repository access"
   },
@@ -78,7 +81,8 @@
     "source_url": "https://github.com/davidtomofficial/Python/blob/16200d10e41010ae04567db2d468329ad46f7977/googleSearch/README.md",
     "changes": [
       "Resolved Markdown navigation against prepared copies or exact original snapshots",
-      "Updated navigation for reference archives and documented partial-snapshot coverage"
+      "Updated navigation for reference archives and documented partial-snapshot coverage",
+      "Added a project summary, navigation and public contact. Preserved the original notes in an expandable section."
     ],
     "source_access": "reference_archive; original-source URL may require repository access"
   },
@@ -116,7 +120,8 @@
     "status": "included_snapshot",
     "source_url": "https://github.com/davidtomofficial/SQL/blob/ede1d19415bf5601dc7dfd95806976cfa4434458/CONTRIBUTING.md",
     "changes": [
-      "Updated navigation for reference archives and documented partial-snapshot coverage"
+      "Updated navigation for reference archives and documented partial-snapshot coverage",
+      "Added the public project email to the contribution guidance."
     ],
     "source_access": "reference_archive; original-source URL may require repository access"
   },
@@ -131,7 +136,8 @@
     "source_url": "https://github.com/davidtomofficial/SQL/blob/ede1d19415bf5601dc7dfd95806976cfa4434458/README.md",
     "changes": [
       "Resolved Markdown navigation against prepared copies or exact original snapshots",
-      "Updated navigation for reference archives and documented partial-snapshot coverage"
+      "Updated navigation for reference archives and documented partial-snapshot coverage",
+      "Added the public project email to the contribution guidance."
     ],
     "source_access": "reference_archive; original-source URL may require repository access"
   },
@@ -196,7 +202,8 @@
     "source_url": "https://github.com/davidtomofficial/SQL/blob/ede1d19415bf5601dc7dfd95806976cfa4434458/SQL180/README.md",
     "changes": [
       "Resolved Markdown navigation against prepared copies or exact original snapshots",
-      "Updated navigation for reference archives and documented partial-snapshot coverage"
+      "Updated navigation for reference archives and documented partial-snapshot coverage",
+      "Added the public project email to the contribution guidance."
     ],
     "source_access": "reference_archive; original-source URL may require repository access"
   },
@@ -210,7 +217,8 @@
     "status": "included_snapshot",
     "source_url": "https://github.com/davidtomofficial/cpp-Examples/blob/b0251e163a63122b2633350189e172189aa52860/CONTRIBUTING.md",
     "changes": [
-      "Updated navigation for reference archives and documented partial-snapshot coverage"
+      "Updated navigation for reference archives and documented partial-snapshot coverage",
+      "Added the public project email to the contribution guidance."
     ],
     "source_access": "reference_archive; original-source URL may require repository access"
   },
@@ -225,7 +233,8 @@
     "source_url": "https://github.com/davidtomofficial/cpp-Examples/blob/b0251e163a63122b2633350189e172189aa52860/Personal%20Projects/README.md",
     "changes": [
       "Resolved Markdown navigation against prepared copies or exact original snapshots",
-      "Updated navigation for reference archives and documented partial-snapshot coverage"
+      "Updated navigation for reference archives and documented partial-snapshot coverage",
+      "Added the public project email to the contribution guidance."
     ],
     "source_access": "reference_archive; original-source URL may require repository access"
   },
@@ -240,7 +249,8 @@
     "source_url": "https://github.com/davidtomofficial/cpp-Examples/blob/b0251e163a63122b2633350189e172189aa52860/Personal%20Projects/TicTacToe/README.md",
     "changes": [
       "Resolved Markdown navigation against prepared copies or exact original snapshots",
-      "Updated navigation for reference archives and documented partial-snapshot coverage"
+      "Updated navigation for reference archives and documented partial-snapshot coverage",
+      "Added a project summary, navigation and public contact. Preserved the original notes in an expandable section."
     ],
     "source_access": "reference_archive; original-source URL may require repository access"
   },
@@ -279,7 +289,8 @@
     "source_url": "https://github.com/davidtomofficial/cpp-Examples/blob/b0251e163a63122b2633350189e172189aa52860/README.md",
     "changes": [
       "Resolved Markdown navigation against prepared copies or exact original snapshots",
-      "Updated navigation for reference archives and documented partial-snapshot coverage"
+      "Updated navigation for reference archives and documented partial-snapshot coverage",
+      "Added the public project email to the contribution guidance."
     ],
     "source_access": "reference_archive; original-source URL may require repository access"
   },
@@ -294,7 +305,8 @@
     "source_url": "https://github.com/davidtomofficial/cpp-Examples/blob/b0251e163a63122b2633350189e172189aa52860/finalB/README.md",
     "changes": [
       "Resolved Markdown navigation against prepared copies or exact original snapshots",
-      "Updated navigation for reference archives and documented partial-snapshot coverage"
+      "Updated navigation for reference archives and documented partial-snapshot coverage",
+      "Added a project summary, navigation and public contact. Preserved the original notes in an expandable section."
     ],
     "source_access": "reference_archive; original-source URL may require repository access"
   },
@@ -335,7 +347,8 @@
     "source_url": "https://github.com/davidtomofficial/cpp-Examples/blob/b0251e163a63122b2633350189e172189aa52860/midtermB/README.md",
     "changes": [
       "Resolved Markdown navigation against prepared copies or exact original snapshots",
-      "Updated navigation for reference archives and documented partial-snapshot coverage"
+      "Updated navigation for reference archives and documented partial-snapshot coverage",
+      "Added a project summary, navigation and public contact. Preserved the original notes in an expandable section."
     ],
     "source_access": "reference_archive; original-source URL may require repository access"
   },
@@ -400,7 +413,8 @@
     "source_url": "https://github.com/davidtomofficial/cpp-Examples/blob/b0251e163a63122b2633350189e172189aa52860/pa08/README.md",
     "changes": [
       "Resolved Markdown navigation against prepared copies or exact original snapshots",
-      "Updated navigation for reference archives and documented partial-snapshot coverage"
+      "Updated navigation for reference archives and documented partial-snapshot coverage",
+      "Added a project summary, navigation and public contact. Preserved the original notes in an expandable section."
     ],
     "source_access": "reference_archive; original-source URL may require repository access"
   },
@@ -489,7 +503,8 @@
     "source_url": "https://github.com/davidtomofficial/cpp-Examples/blob/b0251e163a63122b2633350189e172189aa52860/pa09/README.md",
     "changes": [
       "Resolved Markdown navigation against prepared copies or exact original snapshots",
-      "Updated navigation for reference archives and documented partial-snapshot coverage"
+      "Updated navigation for reference archives and documented partial-snapshot coverage",
+      "Added a project summary, navigation and public contact. Preserved the original notes in an expandable section."
     ],
     "source_access": "reference_archive; original-source URL may require repository access"
   },
@@ -544,7 +559,8 @@
     "source_url": "https://github.com/davidtomofficial/cpp-Examples/blob/b0251e163a63122b2633350189e172189aa52860/pa13/README.md",
     "changes": [
       "Resolved Markdown navigation against prepared copies or exact original snapshots",
-      "Updated navigation for reference archives and documented partial-snapshot coverage"
+      "Updated navigation for reference archives and documented partial-snapshot coverage",
+      "Added a project summary, navigation and public contact. Preserved the original notes in an expandable section."
     ],
     "source_access": "reference_archive; original-source URL may require repository access"
   },
@@ -719,7 +735,8 @@
     "source_url": "https://github.com/davidtomofficial/cpp-Examples/blob/b0251e163a63122b2633350189e172189aa52860/pa13b/README.md",
     "changes": [
       "Resolved Markdown navigation against prepared copies or exact original snapshots",
-      "Updated navigation for reference archives and documented partial-snapshot coverage"
+      "Updated navigation for reference archives and documented partial-snapshot coverage",
+      "Added a project summary, navigation and public contact. Preserved the original notes in an expandable section."
     ],
     "source_access": "reference_archive; original-source URL may require repository access"
   },
@@ -858,7 +875,8 @@
     "source_url": "https://github.com/davidtomofficial/cpp-Examples/blob/b0251e163a63122b2633350189e172189aa52860/pa14/README.md",
     "changes": [
       "Resolved Markdown navigation against prepared copies or exact original snapshots",
-      "Updated navigation for reference archives and documented partial-snapshot coverage"
+      "Updated navigation for reference archives and documented partial-snapshot coverage",
+      "Added a project summary, navigation and public contact. Preserved the original notes in an expandable section."
     ],
     "source_access": "reference_archive; original-source URL may require repository access"
   },
@@ -997,7 +1015,8 @@
     "source_url": "https://github.com/davidtomofficial/cpp-Examples/blob/b0251e163a63122b2633350189e172189aa52860/pa15/README.md",
     "changes": [
       "Resolved Markdown navigation against prepared copies or exact original snapshots",
-      "Updated navigation for reference archives and documented partial-snapshot coverage"
+      "Updated navigation for reference archives and documented partial-snapshot coverage",
+      "Added a project summary, navigation and public contact. Preserved the original notes in an expandable section."
     ],
     "source_access": "reference_archive; original-source URL may require repository access"
   },
@@ -1062,7 +1081,8 @@
     "source_url": "https://github.com/davidtomofficial/cpp-Examples/blob/b0251e163a63122b2633350189e172189aa52860/pa16/README.md",
     "changes": [
       "Resolved Markdown navigation against prepared copies or exact original snapshots",
-      "Updated navigation for reference archives and documented partial-snapshot coverage"
+      "Updated navigation for reference archives and documented partial-snapshot coverage",
+      "Added a project summary, navigation and public contact. Preserved the original notes in an expandable section."
     ],
     "source_access": "reference_archive; original-source URL may require repository access"
   },
@@ -1143,7 +1163,8 @@
     "source_url": "https://github.com/davidtomofficial/cpp-Examples/blob/b0251e163a63122b2633350189e172189aa52860/pa17b/README.md",
     "changes": [
       "Resolved Markdown navigation against prepared copies or exact original snapshots",
-      "Updated navigation for reference archives and documented partial-snapshot coverage"
+      "Updated navigation for reference archives and documented partial-snapshot coverage",
+      "Added a project summary, navigation and public contact. Preserved the original notes in an expandable section."
     ],
     "source_access": "reference_archive; original-source URL may require repository access"
   },
@@ -1342,7 +1363,8 @@
     "source_url": "https://github.com/davidtomofficial/cpp-Examples/blob/b0251e163a63122b2633350189e172189aa52860/pa18/README.md",
     "changes": [
       "Resolved Markdown navigation against prepared copies or exact original snapshots",
-      "Updated navigation for reference archives and documented partial-snapshot coverage"
+      "Updated navigation for reference archives and documented partial-snapshot coverage",
+      "Added a project summary, navigation and public contact. Preserved the original notes in an expandable section."
     ],
     "source_access": "reference_archive; original-source URL may require repository access"
   },

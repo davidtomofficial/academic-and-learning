@@ -1,4 +1,15 @@
+# Book cipher exercise (pa08)
 
+[Back to the collection](../../../../../../README.md#coursework) · CSN C++ · 2023
+
+This C++ file processing exercise uses arrays to organize records and look up characters in a reference text. The public files include sample messages and the program, while the reference book remains in the archive.
+
+[Read the C++ source](pa08.cpp) · [Sample input](pa08-CodedMessage0.txt)
+
+<details>
+<summary>Historical project notes and setup instructions</summary>
+
+These are the original course notes. Follow your course’s academic integrity policy.
 
 > **Collection snapshot.** Some original files remain in the reference archive (1 mapped file); this snapshot may not build or run. Original dates and learning claims below are historical. See the [source manifest](../../../../../../SOURCE-MANIFEST.json) and [coverage notes](../../../../../../RIGHTS-AND-PROVENANCE.md#material-retained-in-reference-archives).
 
@@ -63,7 +74,11 @@ Once downloaded, import the library and restart your IDE.
 6. Contribute to further developments.
 7. Repeat as needed
 
+</details>
+
 ## Contributing
+
+For questions or corrections, email David Tom at [david.tom@davidtomofficial.com](mailto:david.tom@davidtomofficial.com).
 
 See the repository-local [contribution guide](../../../../../../provenance/cpp-examples/CONTRIBUTING.md) for reporting issues and submitting focused pull requests while preserving the educational context.
 

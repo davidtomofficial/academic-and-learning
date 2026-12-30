@@ -1,3 +1,18 @@
+# SynonymSearcher · Expanding search queries with Python
+
+[Back to the collection](../../../README.md#independent-learning) · Independent learning · 2023
+
+This experiment checks spelling, looks up synonyms using NLTK’s WordNet and combines them into alternative searches. The number of queries can multiply with each word, which makes short inputs useful for studying the trade-off between coverage and cost.
+
+[Read the query builder](SynonymSearcher.py#L185-L205) · [Follow a search from input to output](SynonymSearcher.py#L249-L267)
+
+[Partial snapshot](../../../RIGHTS-AND-PROVENANCE.md#material-retained-in-reference-archives) · [Source manifest](../../../SOURCE-MANIFEST.json)
+
+<details>
+<summary>Historical notebook notes and sample output</summary>
+
+These notes document the original environment. The commands and examples may depend on older software. Review the search provider’s terms before sending queries.
+
 ##### D. Tom 11/2023
 
 > **Collection snapshot.** Some original files remain in the reference archive (1 mapped file); this snapshot may not build or run. Original dates and learning claims below are historical. See the [source manifest](../../../SOURCE-MANIFEST.json) and [coverage notes](../../../RIGHTS-AND-PROVENANCE.md#material-retained-in-reference-archives).
@@ -43,6 +58,8 @@ This comprehensive approach ensures that the project not only meets its immediat
 5. [Main()](#10)<br>
 6. [Complexity](#12)<br>
 7. [Conclusion](#14)<br>
+
+</div>
 
 # Setting up the Environment<a id="0"></a>
 The following setup enables the download and import of the NLTK and Google-Search libraries for the project's specific use cases. This environment includes modules that allow obtaining user input, generating a list of words associated with that input, and initiating web scraping. Additional optimization methods can be implemented to add, remove, or omit certain words and modules, tailoring them to the project's specific requirements.
@@ -411,3 +428,11 @@ This model provides a basic understanding of the system's complexity. However, i
 The program functions by generating synonyms for each input word and combining these to produce a set of results.  Its operational efficiency is directly tied to the input's complexity and the number of synonyms requested.  For instance, with a single-word input like "hello" having 10 synonyms, the result is straightforward: 10 synonyms plus the original word, yielding 11 outcomes.  However, the scaling becomes more significant with a two-word input such as "hello world".  Here, the program generates synonyms for each word, considering 10 synonyms for each, leading to a multiplication of possibilities.  The total results then become 10 synonyms for 'hello' times 10 for 'world', amounting to 100 combinations, plus 4 additional outcomes for the combination of original and synonymous words.
 
 This illustrates the logarithmic growth in the program's output based on the inputs.  It's crucial to be aware of this exponential increase in results with the addition of more words and synonyms.  Such scaling can lead to a rapid escalation in the number of outcomes, potentially impacting the program's performance and mangeability of the results.  Users should exercise caution when increasing the number of input words and synonyms to avoid overwhelming system resources and to maintin practical usability of the output.
+
+</details>
+
+## Contributing
+
+For questions or corrections, email David Tom at [david.tom@davidtomofficial.com](mailto:david.tom@davidtomofficial.com).
+
+[Contribution guide](../../../provenance/python/CONTRIBUTING.md) · [Licensing notes](../../../provenance/python/README.md#license) · [Source manifest](../../../SOURCE-MANIFEST.json)

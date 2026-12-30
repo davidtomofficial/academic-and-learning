@@ -1,3 +1,16 @@
+# Grade calculator for CSV files (pa09)
+
+[Back to the collection](../../../../../../README.md#coursework) · CSN C++ · 2023
+
+This C++ program reads student scores from a CSV file and prints a table of averages, letter grades and grade points.
+
+[Read the grade calculator](pa09.cpp) · [Sample CSV](pa09-data0.csv)
+
+<details>
+<summary>Historical project notes and setup instructions</summary>
+
+These are the original course notes. Follow your course’s academic integrity policy.
+
 # pa09
 
 > **Collection snapshot.** Original dates and learning claims below are historical. See the [source manifest](../../../../../../SOURCE-MANIFEST.json) and [coverage notes](../../../../../../RIGHTS-AND-PROVENANCE.md#material-retained-in-reference-archives).
@@ -60,7 +73,11 @@ Once downloaded, import the library and restart your IDE.
 6. Contribute to further developments.
 7. Repeat as needed
 
+</details>
+
 ## Contributing
+
+For questions or corrections, email David Tom at [david.tom@davidtomofficial.com](mailto:david.tom@davidtomofficial.com).
 
 See the repository-local [contribution guide](../../../../../../provenance/cpp-examples/CONTRIBUTING.md) for reporting issues and submitting focused pull requests while preserving the educational context.
 
